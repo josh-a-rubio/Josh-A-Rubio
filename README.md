@@ -8,7 +8,7 @@
 
 ## 👨‍💻 What I’m Working On 
 
-- 🚨 Currently focused on IT and Cloud Infrastructure
+- 🚨 Currently focused on IT Support and Networking
 - 🛠️ Building hands-on projects in server environments
 
 ## 📫 Reach Me
