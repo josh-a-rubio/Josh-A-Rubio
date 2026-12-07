@@ -10,6 +10,7 @@
 
 - 🚨 Currently focused on IT Support and Networking
 - 🛠️ Building hands-on projects in server environments
+- 🥧 Developing Raspberry Pi home lab
 
 ## 📫 Reach Me
 
